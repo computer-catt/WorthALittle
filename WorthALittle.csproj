@@ -39,5 +39,9 @@
             <HintPath>libs/PhotonRealtime.dll</HintPath>
         </Reference>
     </ItemGroup>
+    <ItemGroup>
+      <None Remove="libs\Assembly-CSharp-eega.dll" />
+      <None Remove="libs\PhotonRealtimeeegd.dll" />
+    </ItemGroup>
 
 </Project>

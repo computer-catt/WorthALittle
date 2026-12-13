@@ -1,0 +1,9 @@
+{
+    "name": "WorthALittle",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/computer-catt/WorthALittle",
+    "description": "R.E.P.O mod that makes objects torn off their hinges a little valuable!",
+    "dependencies": [
+      "BepInEx-BepInExPack-5.4.2305"
+    ]
+  }
